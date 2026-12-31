@@ -23,9 +23,11 @@ Running a crew? Update the lead first; members follow on their own. Details:
 
 ## [Unreleased]
 
+## [1.24.3] - 2026-12-31
+
 ### Fixed
 
-- **OpenCode Chat reads the plugin channel when its database has nothing.** History already fell back to the running server's plugin for a session `opencode.db` had not written yet, but Chat answered "no log" instead. It now asks the same channel and numbers those turns in the live window's own `gen`, `rev` and `seq`, so polling, "Load older" and the prompt pin work exactly as they do for a journal.
+- **OpenCode Chat reads the plugin channel when its database has nothing.** History already fell back to the running server's plugin for a session `opencode.db` had not written yet, but Chat answered "no log" instead. It now asks the same channel and numbers those turns in the live window's own `gen`, `rev` and `seq`, so polling, "Load older" and the prompt pin work exactly as they do for a journal. ([dcc2520](https://github.com/AltanS/collie/commit/dcc2520f))
 
 ## [1.24.2] - 2026-10-28
 
